@@ -142,3 +142,9 @@ uv.lock
 # The import is done; template sync must not bring them back.
 .agents/skills/blueprint-import/
 .agents/skills/blueprint-scaffold/
+
+# ── Added by script/prune-blueprint ──────────────────────────
+script/blueprint-workspace
+ha-blueprint.code-workspace
+.claude/settings.project.json
+.markdownignore
